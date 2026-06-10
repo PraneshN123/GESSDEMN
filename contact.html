@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Gessdemn Global Services</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,1,0" />
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="gess.png" alt="Gessdemn Logo" class="nav-logo">
+            </a>
+            
+            <nav class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="portfolio.html" class="nav-link">Portfolio</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="careers.html" class="nav-link">Careers</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="contact.html" class="btn btn-primary active">Let's Talk</a>
+            </div>
+
+            <button class="mobile-toggle" id="mobile-toggle">
+                <span class="material-symbols-outlined">menu</span>
+            </button>
+        </div>
+
+        <div class="mobile-menu" id="mobile-menu">
+            <nav>
+                <a href="index.html" class="mobile-link">Home</a>
+                <a href="services.html" class="mobile-link">Services</a>
+                <a href="portfolio.html" class="mobile-link">Portfolio</a>
+                <a href="about.html" class="mobile-link">About Us</a>
+                <a href="careers.html" class="mobile-link">Careers</a>
+                <a href="contact.html" class="btn btn-primary mobile-btn active">Let's Talk</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="inner-page-header text-center">
+            <div class="container">
+                <h1 class="page-title animate-on-scroll">Let's Talk</h1>
+                <p class="page-subtitle animate-on-scroll">Ready to start a project? Fill out the form below and our team will get back to you within 24 hours.</p>
+            </div>
+        </section>
+
+        <section class="contact-section container">
+            <div class="contact-grid animate-on-scroll">
+                
+                <div class="contact-info-panel">
+                    <h2>Get in Touch</h2>
+                    <p>Whether you have a question about our services, pricing, or anything else, our team is ready to answer all your questions.</p>
+                    
+                    <ul class="contact-details-list">
+                        <li>
+                            <span class="material-symbols-outlined icon-accent">location_on</span>
+                            <div>
+                                <strong>Headquarters</strong>
+                                <p>88, Varadharajapuram Main Road,<br>Coimbatore, Tamilnadu - 641015</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="material-symbols-outlined icon-accent">phone</span>
+                            <div>
+                                <strong>Call Us</strong>
+                                <p>+91 90434 05419</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="material-symbols-outlined icon-accent">mail</span>
+                            <div>
+                                <strong>Email Us</strong>
+                                <p>info@gessdemn.com</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="material-symbols-outlined icon-accent">schedule</span>
+                            <div>
+                                <strong>Business Hours</strong>
+                                <p>Monday - Friday: 9:00 AM - 6:00 PM</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="contact-form-container glass-card">
+                    <form class="contact-form">
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                            <div class="form-group">
+                                <label for="firstName">First Name</label>
+                                <input type="text" id="firstName" name="firstName" placeholder="John" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name</label>
+                                <input type="text" id="lastName" name="lastName" placeholder="Doe" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Work Email</label>
+                            <input type="email" id="email" name="email" placeholder="john@company.com" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="service">Service Required</label>
+                            <select id="service" name="service" style="width: 100%; padding: 0.875rem 1rem; border: 1px solid var(--border-color); border-radius: 12px; background: var(--bg-primary); font-family: inherit; font-size: 1rem;">
+                                <option value="">Select a service...</option>
+                                <option value="web">Web Development</option>
+                                <option value="app">Mobile App Development</option>
+                                <option value="seo">SEO Optimization</option>
+                                <option value="marketing">Digital Marketing</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Project Details</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Tell us about your goals..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <img src="gess.png" alt="Gessdemn Logo" class="nav-logo" style="margin-bottom: 1rem;">
+                    </a>
+                    <p class="footer-desc">Professional IT solutions to boost your business performance. Elevate your digital presence.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                        <li><a href="portfolio.html">Our Portfolio</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">Web Development</a></li>
+                        <li><a href="services.html">SEO</a></li>
+                        <li><a href="services.html">Digital Marketing</a></li>
+                        <li><a href="services.html">App Development</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <ul class="contact-info">
+                        <li><span class="material-symbols-outlined">location_on</span> 88, Varadharajapuram Main Road, Coimbatore</li>
+                        <li><span class="material-symbols-outlined">phone</span> +91-9043405419</li>
+                        <li><span class="material-symbols-outlined">mail</span> info@gessdemn.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Gessdemn Global Services. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
